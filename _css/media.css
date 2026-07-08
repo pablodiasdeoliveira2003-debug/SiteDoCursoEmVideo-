@@ -1,0 +1,26 @@
+@charset "utf-8";
+
+div#tv-radio {
+    width: 900px;
+    height: 580px;
+    margin: auto;
+    background: url("../_imagens/radio-tv.png") no-repeat;
+}
+
+audio#musica {
+    display: block;
+    position: relative;
+    top: 495px;
+    left: 600px;
+    width: 300px;
+    transform: scale(0.8);
+    transform-origin: top left
+}
+
+video#filme {
+    display: block;
+    position: relative;
+    left: 77px;
+    top: 70px;
+    width: 460px;
+}
